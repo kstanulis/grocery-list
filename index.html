@@ -145,7 +145,7 @@ textarea.sharetext{width:100%; min-height:160px; font:inherit; font-size:.9rem; 
 <body>
 <header class="top">
   <h1>Dinner plan and grocery lists: 28 November to 12 December</h1>
-  <p class="sub">Two weeks this time. Meat comes from the freezer and one Chung Wan order. Everything else is one local shop per week. Amounts cover 3 adults and 2 children at dinner, plus next-day leftovers for two adult lunches. Tap a tab to switch sections; ticks on the shopping lists are saved on your device.</p>
+  <p class="sub">Two weeks this time. Meat comes from the freezer and the local shop. Everything else is one local shop per week. Amounts cover 3 adults and 2 children at dinner, plus next-day leftovers for two adult lunches. Tap a tab to switch sections; ticks on the shopping lists are saved on your device.</p>
 </header>
 
 <nav class="tabs" aria-label="Sections">
@@ -175,29 +175,34 @@ var MENU = [
     ['Wed','Pork stir fry and green beans with rice (p. 27)','Minced pork, about 650 g, from the freezer. 15 minutes to cook. Cook extra rice for the boys’ Thursday lunch','Tue night','p27','','Leave the chilli garlic sauce out of the pan and add it to adult plates at the table.'],
     ['Thu','Chicken tacos (Beef/Chicken Tacos, p. 9)','Chicken breast, about 1 kg, from the new order','Wed night','p9','Taco','Leave out the cayenne. The boys can build soft tacos with chicken and cheese.'],
     ['Fri','Chicken adobo with broccoli and rice (p. 30)','Boneless chicken leg, about 2 kg, from the new order. Marinate 1 to 3 hours, then 50 minutes on the stove. Makes enough for Saturday lunch','Thu night','p30','','Mild already. Serve the boys chicken pieces with rice and plenty of sauce.'],
-    ['Sat','Leftovers or eat out. Move the gyros chicken to the fridge tonight','','','']
+    ['Sat','Leftovers or eat out','','','']
   ],
   [
-    ['Sun','Sheet pan chicken gyros (p. 10)','Boneless chicken leg, about 1 kg. Chicken, chickpeas and garlic on one tray, 35 minutes. Serve with pita, cucumber salad and yogurt sauce','Sat night','p10','','Give the boys plain chicken in pita with cucumber; yogurt sauce on the side.'],
-    ['Mon','Protein with greens: salmon and broccoli (p. 14)','Salmon fillet, about 1 kg, from the new order. Season with olive oil, salt, pepper and Italian seasoning; roast with broccoli at 220°C for 12 to 15 minutes. Serve the adults with rice. Make enough for Tuesday lunches','Sun night','p14','','Butter pasta: boil 250 g small pasta, drain, stir in butter and a little parmesan. Serve with flaked salmon.'],
-    ['Tue','Buffalo chicken wraps (p. 13)','Chicken breast, about 700 g','Mon night','p13','Wrap','Before adding the hot sauce, cook the boys’ strips with just oil, paprika and salt.'],
-    ['Wed','White bean chicken chili (White Bean Chile, p. 33)','Chicken breast, about 700 g. One pot, 40 minutes','Tue night','p33','','Leave out the cayenne. Top the boys’ bowls with cheese and serve with chips for scooping.'],
+    ['Sun','Sheet pan chicken gyros (p. 10)','Boneless chicken thighs, about 1 kg, bought fresh at the local shop. Chicken, chickpeas and garlic on one tray, 35 minutes. Serve with pita, cucumber salad and yogurt sauce','—','p10','','Give the boys plain chicken in pita with cucumber; yogurt sauce on the side.'],
+    ['Mon','Protein with greens: salmon and broccoli (p. 14)','The salmon fillet in the freezer, plus fresh salmon from the local shop to make about 1 kg in total. Season with olive oil, salt, pepper and Italian seasoning; roast with broccoli at 220°C for 12 to 15 minutes. Serve the adults with rice. Make enough for Tuesday lunches','Sun night (the frozen fillet)','p14','','Butter pasta: boil 250 g small pasta, drain, stir in butter and a little parmesan. Serve with flaked salmon.'],
+    ['Tue','Buffalo chicken wraps (p. 13)','Chicken breast, about 700 g, bought fresh on Sunday and kept in the fridge','—','p13','Wrap','Before adding the hot sauce, cook the boys’ strips with just oil, paprika and salt.'],
+    ['Wed','White bean chicken chili (White Bean Chile, p. 33)','Chicken breast, about 700 g, bought on Sunday. Freeze it on Sunday, then move it to the fridge Tuesday night. One pot, 40 minutes','Tue night','p33','','Leave out the cayenne. Top the boys’ bowls with cheese and serve with chips for scooping.'],
     ['Thu','Cheesy eggplant bake (p. 20)','No meat. Makes 8 servings, so Friday lunches are covered. Tonight, also cook 400 g (2 cups) of rice and chill it for Friday','—','p20','','Skip the chilli flakes. Cut the eggplant small so it melts into the sauce.'],
-    ['Fri','Kimchi fried rice (p. 29)','Minced pork, about 300 g, from the freezer, in place of the frankfurter. Double the recipe. Uses Thursday’s cold rice','Thu night','p29','','Before adding the kimchi and sauce, take out two portions of egg, pork and pea fried rice with a little soy sauce.'],
+    ['Fri','Kimchi fried rice (p. 29)','Frankfurters from the local shop, as the recipe uses (the pork mince is gone). Double the recipe. Uses Thursday’s cold rice','—','p29','','Before adding the kimchi and sauce, take out two portions of egg, frankfurter and pea fried rice with a little soy sauce.'],
     ['Sat','Leftovers or eat out','','','']
   ]
 ];
 
 /* Meat for these two weeks. [item, buy, used in] */
 var FREEZER_HAVE = [
-  ['Chicken breast','1 pack','Wk 1 Mon Mediterranean chicken, about 900 g'],
-  ['Minced pork','Check amount','Wk 1 Wed pork and green beans 650 g; Wk 2 Fri kimchi fried rice 300 g']
+  ['Salmon fillet','1 fillet','Wk 2 Mon salmon and broccoli']
 ];
 var FREEZER = [
-  ['RF Thailand chicken leg, boneless','3 packs','Wk 1 Fri chicken adobo 2 kg; Wk 2 Sun chicken gyros 1 kg'],
-  ['RF Thailand chicken breast','3 packs','Wk 1 Thu chicken tacos 1 kg; Wk 2 Tue buffalo wraps 700 g; Wk 2 Wed white bean chili 700 g (about 600 g spare for later in December)'],
-  ['Norway salmon fillet','about 1 kg','Wk 2 Mon salmon and broccoli'],
-  ['Brazil minced pork','1 pack, if needed','Only if the freezer has less than 950 g. Tops up Wk 1 Wed and Wk 2 Fri']
+  ['Boneless chicken thighs','about 1 kg','Sun chicken gyros'],
+  ['Salmon fillet','top up to 1 kg','Mon salmon and broccoli, with the fillet in the freezer'],
+  ['Chicken breast','about 1.4 kg','Tue wraps 700 g; Wed chili 700 g (freeze on Sunday)'],
+  ['Frankfurters','1 pack','Fri kimchi fried rice']
+];
+var MEAT_W2 = [
+  ['Boneless chicken thighs (Sun gyros)','about 1 kg'],
+  ['Salmon fillet (Mon), with the frozen fillet','top up to 1 kg'],
+  ['Chicken breast (Tue wraps and Wed chili)','about 1.4 kg'],
+  ['Frankfurters (Fri kimchi fried rice)','1 pack']
 ];
 
 var SHOP = [
@@ -227,6 +232,7 @@ var SHOP = [
     ]
   },
   { /* WEEK 2 */
+    'Meat (local shop)': MEAT_W2,
     'Produce':[
       ['Cucumber (gyros salad)','1'],['Cherry tomatoes (gyros)','1 punnet'],['Red onion (gyros)','1'],['Broccoli (Mon salmon)','2 heads'],['Yellow onions (chili and eggplant bake)','2'],
       ['Lemons (gyros)','3'],['Garlic','2 heads'],['Fresh dill (or use dried)','1 small bunch'],['Fresh basil (eggplant bake)','1 pack'],
@@ -369,7 +375,7 @@ function menuPanel(){
   var p = el('section', {class:'panel', id:'p-menu', role:'tabpanel'});
   p.appendChild(el('div', {class:'note'}, [
     el('p', {text:'Each week runs Sunday to Saturday. Week 1 starts tonight, Saturday 28 November, with a soup that uses the beans and tomatoes already at home. Sundays are a slow cooker or sheet pan dinner. Mondays are protein with greens (chicken or salmon roasted with vegetables), with butter pasta for the boys. Saturday is open for leftovers or eating out.'}),
-    el('p', {text:'Week 1 Sunday to Wednesday uses meat already in the freezer and from the local shop. The Chung Wan order needs to arrive by Wednesday 2 December, because the taco chicken moves to the fridge that night.'}),
+    el('p', {text:'Week 1 Sunday to Wednesday uses meat already in the freezer and from the local shop. The Chung Wan order did not come, so Week 2’s chicken and salmon are on the Week 2 local shop list.'}),
     el('p', {text:'Underlined dishes open the recipe page from the menu book. Recipes serve 4, so make about 1½ times the recipe unless the note says otherwise. That covers dinner plus two adult lunches.'}),
     el('p', {text:'Lunches'}),
     (function(){
@@ -406,8 +412,8 @@ function menuPanel(){
 
 function freezerPanel(){
   var p = el('section', {class:'panel', id:'p-freezer', role:'tabpanel'});
-  p.appendChild(el('h2', {text:'Chung Wan order for these two weeks'}));
-  p.appendChild(el('p', {class:'sub', text:'Place the order now so it arrives by Wednesday 2 December. Pack sizes assume about 1 kg; if the packs are bigger, there is spare. Portion into meal-size bags and label each with the week and night.'}));
+  p.appendChild(el('h2', {text:'Week 2 meat: buy at the local shop'}));
+  p.appendChild(el('p', {class:'sub', text:'The Chung Wan order did not come. Buy Week 2’s meat with the Sunday shop; it is also on the Week 2 list. Freeze the Wednesday chicken until Tuesday night.'}));
   function table(rows){
     var tbody = el('tbody');
     rows.forEach(function(r){
@@ -420,12 +426,7 @@ function freezerPanel(){
   }
   p.appendChild(table(FREEZER));
   p.appendChild(el('h2', {text:'Already in the freezer'}));
-  p.appendChild(el('p', {class:'sub', text:'Check the minced pork before ordering. The two weeks need about 950 g. If there is less, add the minced pork line above.'}));
   p.appendChild(table(FREEZER_HAVE));
-  p.appendChild(el('h2', {text:'From the local shop instead'}));
-  var ul0 = el('ul');
-  ['Mild chorizo, about 200 g, for tonight’s soup', 'Pork sausages, about 700 g, for Week 1 Tuesday'].forEach(function(t){ ul0.appendChild(el('li', {text:t})); });
-  p.appendChild(ul0);
   p.appendChild(el('h2', {text:'Where the savings come from'}));
   var ul = el('ul');
   [
@@ -556,7 +557,7 @@ function renderWeek(i, p){
     renderWeek(i);
   });
   p.appendChild(el('div', {class:'tools'}, [reset]));
-  p.appendChild(el('p', {class:'fine', text:'Amounts are rounded for about six adult portions per dinner. Chicken and minced pork are not listed because they come from the freezer and the Chung Wan order.'}));
+  p.appendChild(el('p', {class:'fine', text:'Amounts are rounded for about six adult portions per dinner. Week 2 meat is listed under Meat (local shop) because the Chung Wan order did not come.'}));
   if (document.getElementById('prog-0')) updateProgress();
 }
 
@@ -639,7 +640,7 @@ var main = document.getElementById('main');
 var tablist = document.getElementById('tablist');
 var defs = [
   ['Menu', menuPanel()],
-  ['Meat order', freezerPanel()],
+  ['Meat', freezerPanel()],
   ['Week 1 list', weekPanel(0)], ['Week 2 list', weekPanel(1)],
   ['Snacks', snackPanel()],
   ['Pantry', pantryPanel()]
