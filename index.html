@@ -183,7 +183,7 @@ var MENU = [
     ['Tue','Buffalo chicken wraps (p. 13)','Chicken breast, about 700 g, bought fresh on Sunday and kept in the fridge','—','p13','Wrap','Before adding the hot sauce, cook the boys’ strips with just oil, paprika and salt.'],
     ['Wed','White bean chicken chili (White Bean Chile, p. 33)','Chicken breast, about 700 g, bought on Sunday. Freeze it on Sunday, then move it to the fridge Tuesday night. One pot, 40 minutes','Tue night','p33','','Leave out the cayenne. Top the boys’ bowls with cheese and serve with chips for scooping.'],
     ['Thu','Cheesy eggplant bake (p. 20)','No meat. Makes 8 servings, so Friday lunches are covered. Tonight, also cook 400 g (2 cups) of rice and chill it for Friday','—','p20','','Skip the chilli flakes. Cut the eggplant small so it melts into the sauce.'],
-    ['Fri','Kimchi fried rice (p. 29)','Frankfurters from the local shop, as the recipe uses (the pork mince is gone). Double the recipe. Uses Thursday’s cold rice','—','p29','','Before adding the kimchi and sauce, take out two portions of egg, frankfurter and pea fried rice with a little soy sauce.'],
+    ['Fri','Kimchi fried rice (p. 29)','Pork belly, about 300 g, from the local shop, in place of the frankfurter. Freeze it on Sunday. Slice it thin and fry until crisp before adding the rest. Double the recipe. Uses Thursday’s cold rice','Thu night','p29','','Before adding the kimchi and sauce, take out two portions of egg, pork and pea fried rice with a little soy sauce. Cut the boys’ pork pieces small.'],
     ['Sat','Leftovers or eat out','','','']
   ]
 ];
@@ -196,13 +196,13 @@ var FREEZER = [
   ['Boneless chicken thighs','about 1 kg','Sun chicken gyros'],
   ['Salmon fillet','top up to 1 kg','Mon salmon and broccoli, with the fillet in the freezer'],
   ['Chicken breast','about 1.4 kg','Tue wraps 700 g; Wed chili 700 g (freeze on Sunday)'],
-  ['Frankfurters','1 pack','Fri kimchi fried rice']
+  ['Pork belly','about 300 g','Fri kimchi fried rice (freeze on Sunday)']
 ];
 var MEAT_W2 = [
   ['Boneless chicken thighs (Sun gyros)','about 1 kg'],
   ['Salmon fillet (Mon), with the frozen fillet','top up to 1 kg'],
   ['Chicken breast (Tue wraps and Wed chili)','about 1.4 kg'],
-  ['Frankfurters (Fri kimchi fried rice)','1 pack']
+  ['Pork belly (Fri kimchi fried rice)','about 300 g']
 ];
 
 var SHOP = [
@@ -413,7 +413,7 @@ function menuPanel(){
 function freezerPanel(){
   var p = el('section', {class:'panel', id:'p-freezer', role:'tabpanel'});
   p.appendChild(el('h2', {text:'Week 2 meat: buy at the local shop'}));
-  p.appendChild(el('p', {class:'sub', text:'The Chung Wan order did not come. Buy Week 2’s meat with the Sunday shop; it is also on the Week 2 list. Freeze the Wednesday chicken until Tuesday night.'}));
+  p.appendChild(el('p', {class:'sub', text:'The Chung Wan order did not come. Buy Week 2’s meat with the Sunday shop; it is also on the Week 2 list. Freeze the Wednesday chicken and the pork belly on Sunday.'}));
   function table(rows){
     var tbody = el('tbody');
     rows.forEach(function(r){
